@@ -1,0 +1,65 @@
+O conteúdo desta aula cai na prova e em trabalhos.
+
+Antigamente a ideia de rede era diferente, hoje temos conexão internet via wi-fi e cabo de rede.
+
+Mas antes era conexão em série, que são: pc1, pc2, pc3;
+  Pc1 conectava com pc2, pc2 em pc3 e por aí;
+PORÉM, se pc2 cai, pc3, pc4 e todos para frente caem;
+
+Após isso, criaram uma forma de resolver, todos ligam em todos;
+PORÉM: Custo elevado, demasiadamente;
+
+Hoje, temos o switch, aonde todas as máquinas conectam nele;
+  Se uma máquina cai, somente ela cai;
+  Se o switch cai, somente os que conectam no switch cai, o resto da rede não cai;
+
+PROTOCOLOS (EX):
+1- O que é protocolo?
+Conjunto de regras que permitem a troca de informações entre vários dispositivos distribuidos;
+Os protocolos sendo eles http, tcp/ip e até wifi;
+Permite uma conexão sem caos, define quem fala primeiro e quem fala depois;
+É o carteiro, envia a carta para onde tem q ser enviada;
+
+O que é um computador? O que é computação?
+Máquina digital que possui entrada, processamento e saída;
+
+Toda comunicação passa por vários protocolos;
+
+2- O que é IMAP, POP3 e SMTP?
+  SMTP leva a mensagem para o servidor do destinatário, além de validar o mesmo;
+  POP3 modo antigo, baixa todas as mensagens e apaga elas do servidor, aonde somente você tem acesso,
+  IMAP Lê essas mensagens de forma moderna, ou seja, lê do servidor/nuvem, não precisa baixar todos os emails;
+  as mensagens em questão são instruções e metadados e após o metadado
+
+Esses 3 protocolos são usados para emails;
+
+Um exemplo de sistema distribuído é o caixa eletrônico/automático de bancos;
+O sistema distribuido deve se conectar com arquiteturas antigas, por mais que sejam diferentes;
+
+CLUSTER:
+Agrupamento de computadores, ajuda a compartilhar recurso computacional, aonde um programa não necessite de somente esse recurso;
+Se precisar, tem mais;
+
+3- O que é http, https e ssh?
+http é a base de qualquer site em qualquer navegador, HTTPS é http com criptografia e segurança;
+SSH é um modo de acessar qualquer computador remotamente utilizando a internet.
+
+
+NOME: VÍTOR HENRIQUE DE MELO
+      DANIEL FELIPE HERMAN MARQUES
+      DANIEL HENRIQUE BICHOF ALVES
+
+Tema: Amazon S3
+
+Armazenamento de objetos distribuído globalmente. 
+Os dados são replicados entre "Availability Zones" (datacenters diferentes na mesma região) para garantir disponibilidade de 99,999999999%.
+
+1- Arquitetura Distribuída Globalmente;
+2- Escala Massiva e Elasticidade;
+3- Particionamento e Replicação;
+
+
+
+
+
+
